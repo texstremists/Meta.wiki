@@ -1,0 +1,1 @@
+We are operated by [Crocker's Rules](http://sl4.org/crocker.html).

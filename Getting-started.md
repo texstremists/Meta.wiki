@@ -14,7 +14,7 @@ Once you're set-up, you have two options:
 - or clone, pull, commit and push your modifications from your own computer.
 The first option allows you to keep things simple by avoiding the direct use of Git commands or local repositories.
 ### Requirements
-- Always fill in the commit comment section by describing your modifications with just a few words (for example, *add myBeamer template* or *fix myCode dispay bug*). 
-- For new projects, add a `README.md` file describing its contents and possibly linking it with with other elements or wiki pages.
+- Always fill in the commit comment section by describing your modifications with just a few words (for example, *add myBeamer template* or *fix myCode display bug*). 
+- For new projects, add a `README.md` file describing its contents and possibly linking it with other elements or wiki pages.
 - When relevant, complete the main repos`README.md` file with a quick description and a link.
 - Keep things tidy!

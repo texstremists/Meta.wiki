@@ -16,6 +16,7 @@ Here is what we rely on.
 - [Git](https://en.wikipedia.org/wiki/Git), a software used for tracking all the changes made in a set of files.
 - [GitHub](https://en.wikipedia.org/wiki/GitHub), an online platform where one can freely store their project.
 - [Gitter](https://en.wikipedia.org/wiki/Gitter), an online chatroom that was initially created to follow github projects.
+
 Note that you **do not need** to use Git to participate in this platform. 
 
 Want to know more about those? Visit [this page](https://rogerdudler.github.io/git-guide/) to get started with git on your computer or [GitHub's help page](https://help.github.com/) for this website's specifics.

@@ -26,6 +26,7 @@ The first option allows you to keep things simple by avoiding the direct use of 
 GitHub is meant to help developping projects, not to be used as a backup solution or a cloud service. The maximum file size is of **100 Mb** and a repository should not exceed **1 Gb**.
 - Do not upload more than needed: **sources** alone are sufficient for a code, **links** are more appropriate than files.
 - Generally **avoid binary files**: `.doc`, `.pdf` ... anything you cannot read with a simple text editor.
+- For versioning large files, use [git LFS](https://git-lfs.github.com/).
 
 #### Most importantly
 

@@ -12,7 +12,7 @@ Join us on [Gitter](https://gitter.in/GeM-ECN/) to make your suggestion and ask 
 ### Commit it
 Once you're set-up, you have two options:
 - do everything from your **web browser** using GitHub's interface;
-- or clone, pull, commit and push your modifications from your** own computer**.
+- or clone, pull, commit and push your modifications from your **own computer**.
 
 The first option allows you to keep things simple by avoiding the direct use of Git commands or local repositories.
 

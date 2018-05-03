@@ -6,10 +6,10 @@ TeXstremists is a platform dedicated to discussing and sharing useful nerdy thin
 # What's with that name?
 The original discussions where mainly related to the TeX typesetting system, and we needed something catchy.
 
-# What does it consist of ?
+# What does it consist of?
 You will find files on [GitHub repositories](https://github.com/texstremists/) and chats on [Gitter](https://gitter.in/GeM-ECN/).
 
-# How does it work ? 
+# How does it work? 
 By GitHub's vocabulary, this platform is an *organization*, that is a gathering of users working on several independent *repositories* (Git-tracked folders). You will all find them on [the organization's main page](https://github.com/texstremists/). They can be freely accessed but you will need to become a member to make additions or modifications. 
 
 Here is what we rely on.

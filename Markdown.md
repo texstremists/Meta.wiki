@@ -10,3 +10,16 @@ Although Markdown can be edited in a minimalistic text editor, there exist speci
 
 - [Typora](https://typora.io/): Cross-platform, single panel editor with customizable themes, LaTeX support and other yummy things. It is under continuous development. Probably this editor has the richest features. *Typora* can export to many different formats. Check its website for more description.
 - [Remarkable](https://remarkableapp.github.io/) Cross-platform (Linux, Windows), double pane editor with customizable themes, LaTeX support. As opposed to *typora*, *Remarkable* is open-source, [hosted on Github](https://github.com/jamiemcg/remarkable).
+
+## GFM Tips
+
+### Make a table of contents
+There is no embedded syntax to generate tables of contents in Github flavored Markdown (yet). It can be done manually but the process is boring.
+In order to fix that on Linux based systems, you can use [gh-md-toc](https://github.com/ekalinin/github-markdown-toc) to gather the information of a given file and output it as a ready-to-paste code.
+
+1. Edit and save your `file.md`
+2. From your terminal, execute `gh-md-toc file.md`
+3. Paste the output at the beginning of your file
+
+This is an independent bash script, no installation is needed.
+For windows, the author suggests proposed the golang based [cross-platform version](https://github.com/ekalinin/github-markdown-toc.go).

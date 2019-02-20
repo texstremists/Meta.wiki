@@ -4,6 +4,8 @@ Visit [GitHub's guide](https://guides.github.com/features/mastering-markdown/) t
 
 Since Markdown is not yet standardized, several "flavors" exist. This is why different implementations include features not present in other implementations.
 
+Although another markup language, it is worth to mention [reStructuredText](https://en.wikipedia.org/wiki/ReStructuredText) (having the extension `.rst`) as some Markdown editors can parse it. Its detailed relation to Markdown can be read [here](https://gist.github.com/dupuy/1855764). Github also displays Readme files written in reStructuredText (example [here](https://raw.githubusercontent.com/manodeep/Corrfunc/master/README.rst)).
+
 ## Editors
 
 Although Markdown can be edited in a minimalistic text editor, there exist specialized editors for typesetting and reading Markdown documents. We found the following editors outstanding:

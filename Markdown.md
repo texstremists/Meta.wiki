@@ -25,3 +25,9 @@ In order to fix that on Linux based systems, you can use [gh-md-toc](https://git
 
 This is an independent bash script, no installation is needed.
 For windows, the author suggests proposed the golang based [cross-platform version](https://github.com/ekalinin/github-markdown-toc.go).
+
+### Display mathematical formulas
+Github does not yet support formula rendering. Apart from moving to Gitlab, which [does support](https://gitlab.com/gitlab-org/gitlab/blob/master/doc/user/markdown.md#math), [some tricks](https://stackoverflow.com/questions/35498525/latex-rendering-in-readme-md-on-github/) are available for Github as well.
+- [TeXify](https://github.com/agurodriguez/github-texify) is a Github extension that automatically converts *.tex.md files to *.md files with SVG images included upon a push event.
+- Include formulas as raster images using an external LaTeX renderer service, such as CodeCogs. This is cumbersome, makes the source file less readable and results in uglier documents as the image size does not fit to the text height in general.
+- Equations in Jupyter notebooks are rendered by Github. The problem is that Jupyter notebooks are harder to version control and that another README file needs to provide a link to the notebook.
